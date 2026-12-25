@@ -321,7 +321,7 @@ function load(input,source='Imported GeoJSON'){
   $('load').textContent='Import GeoJSON'}
 $('load').onclick=()=>$('file').click();
 $('file').onchange=async e=>{const file=e.target.files&&e.target.files[0];if(!file)return;try{load(JSON.parse(await file.text()),'Imported GeoJSON')}catch(x){$('info').textContent='Import failed: '+(x.message||'invalid GeoJSON')}e.target.value=''};
-const OVERPASS_ENDPOINTS=['https://overpass-api.de/api/interpreter','https://overpass.kumi.systems/api/interpreter'];
+const OVERPASS_ENDPOINTS=['https://overpass-api.de/api/interpreter','https://overpass.private.coffee/api/interpreter'];
 const OVERPASS_QUERY=`[out:json][timeout:30];
 (
  way["building"](${PHASE1_BBOX.join(',')});
