@@ -1,0 +1,13 @@
+{
+  "name": "pristina-3d-live-map",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Phase 1 browser map of central Pristina using a fixed WGS84 / UTM 34N coordinate frame.",
+  "scripts": {
+    "test": "node --test",
+    "serve": "python3 -m http.server 8080"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
